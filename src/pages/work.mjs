@@ -4,7 +4,7 @@ import { finalCta, pageHead, projectVisual } from '../lib/components.mjs';
 export default {
   path: '/work/',
   title: 'Work',
-  description: 'Products designed and engineered by Two Bit Code: Attachment Guard, TimeTracker, TimTim and Burmi. SaaS, desktop and mobile apps taken from idea to production.',
+  description: 'Products designed and engineered by Two Bit Code: a time tracking platform, a mobile app builder, Attachment Guard and Burmi. SaaS, desktop and mobile apps taken from idea to production.',
   crumbs: [['Work']],
 
   render: ({ projects }) => `

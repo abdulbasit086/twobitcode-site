@@ -164,8 +164,8 @@ export const projects = [
     accent: '#ff6a2b',
   },
   {
-    slug: 'timetracker',
-    title: 'TimeTracker',
+    slug: 'time-tracking',
+    title: 'Time Tracking Platform',
     category: 'SaaS · Desktop & mobile apps',
     summary: 'Time tracking for software and IT teams: one-click timers on Windows, Linux, Android, iPhone and browsers that keep counting offline, plus reports by person, project and task with Excel export.',
     body: [
@@ -174,12 +174,12 @@ export const projects = [
     ],
     facts: [['Type', 'SaaS'], ['Platforms', 'Windows, Linux, Android, iOS, web'], ['Status', 'Live product']],
     tags: ['Desktop & mobile apps', 'Offline sync', 'Live product'],
-    image: '/assets/img/projects/timetracker.jpg',
+    image: '/assets/img/projects/time-tracking.jpg',
     accent: '#2dd4bf',
   },
   {
-    slug: 'timtim',
-    title: 'TimTim',
+    slug: 'app-builder',
+    title: 'Mobile App Builder',
     category: 'SaaS · Mobile app builder',
     summary: 'Turns Shopify and WooCommerce stores into branded native iOS and Android apps, built automatically in the cloud, with app-only offers and announcement banners.',
     body: [
@@ -188,7 +188,7 @@ export const projects = [
     ],
     facts: [['Type', 'SaaS'], ['Integrations', 'Shopify, WooCommerce'], ['Platforms', 'iOS, Android']],
     tags: ['Shopify & WooCommerce', 'iOS & Android', 'Live product'],
-    image: '/assets/img/projects/timtim.jpg',
+    image: '/assets/img/projects/app-builder.jpg',
     accent: '#3fbf5a',
   },
   {
