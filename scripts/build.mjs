@@ -31,6 +31,8 @@ async function build() {
   await rm(OUT, { recursive: true, force: true });
   await mkdir(OUT, { recursive: true });
   await cp(join(SRC, 'assets'), join(OUT, 'assets'), { recursive: true });
+  // src/static/ is copied to the site root unchanged (self-contained sub-sites, e.g. /concept/).
+  if (existsSync(join(SRC, 'static'))) await cp(join(SRC, 'static'), OUT, { recursive: true });
 
   // Cache-busting: /assets/x.css → /assets/x.css?v=<content hash>
   const hashes = new Map();

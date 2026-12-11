@@ -23,6 +23,7 @@ npm run build   # write the production site to dist/
 | `src/assets/css/styles.css` | Design system and all shared styles |
 | `src/assets/js/main.js` | Theme toggle, nav, scroll reveals, process tabs, contact form |
 | `src/assets/js/config.js` | Browser-side settings: contact form endpoint, optional hero video |
+| `src/static/` | Copied to the site root as-is. `src/static/concept/` is the PRALEVE & NOCCIARA concept (noindex) at `/concept/` |
 | `scripts/build.mjs` | The build: renders pages, copies assets, adds cache-busting hashes, writes `sitemap.xml` and `robots.txt` |
 
 ### Common edits
